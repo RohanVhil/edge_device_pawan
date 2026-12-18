@@ -1,0 +1,211 @@
+{
+    "installer": "Rohan",
+    "number_of_devices": 11,
+    "VPP ID": 255,
+    "site id": 5,
+    "timezone":"Asia/Kolkata",
+    "mqtt server": "test.mqtt.org",
+    "device_list": [
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600951",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "1",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600964",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "2",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600963",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "3",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600956",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "4",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600947",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "5",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600968",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "6",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600949",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "7",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"solar-inverter",
+            "device_brand":"Sungrow",
+            "part_num":"SG320HX-20",
+            "device_id":"solar-inverter:SG320HX-20:I2631600954",
+            "device_serial_no":"1822060242250044",
+            "rated_power":"125000",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.251",
+                "port": "502",
+                "slave_id": "8",
+                "part_num":"SG320HX-20"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"Elite_440",
+            "device_id":"LT:Elite_440:5692927",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.252",
+                "port": "502",
+                "slave_id": "21",
+                "part_num":"Elite_440"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"Elite_440_1",
+            "device_id":"HT:Elite_440:5675231",
+            "connected_to": "grid",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.252",
+                "port": "502",
+                "slave_id": "22",
+                "part_num":"Elite_440_1"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"Elite_440_1",
+            "device_id":"HT:Elite_440:90788998",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.252",
+                "port": "502",
+                "slave_id": "23",
+                "part_num":"Elite_440_1"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"wms",
+            "device_id":"wms:RS:8273829",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.110",
+                "port": "502",
+                "slave_id": "1",
+                "part_num":"wms"
+            }  
+        }
+    ]
+}

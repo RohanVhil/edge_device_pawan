@@ -1,0 +1,38 @@
+{
+    "EM6436H": {},
+    "SPI250": {},
+    "SP1250K-B-H": {},
+    "EM6400NG": {},
+    "wms": {},
+    "wms_2": {},
+    "MFM376": {},
+    "Elite_440": {},
+    "Elite_440_1": {},
+    "SG320HX-20": {
+        "block1": {
+            "registers": "hr",
+            "byteorder": "BIG",
+            "wordorder": "LITTLE",
+            "start_address": 5000,
+            "Length": 40,
+            "data": {
+                "reactive_power_limit_en": {
+                    "size": 1,
+                    "offset": 35,
+                    "format": "add_16bit_uint",
+                    "switch_register": "NA",
+                    "s_f": "NA",
+                    "m_f": "NA"
+                },
+                "reactive_stpt": {
+                    "size": 1,
+                    "offset": 39,
+                    "format": "add_16bit_int",
+                    "switch_register": "reactive_power_limit_en",
+                    "s_f": "NA",
+                    "m_f": 0.1
+                }
+            }
+        }
+    }
+}

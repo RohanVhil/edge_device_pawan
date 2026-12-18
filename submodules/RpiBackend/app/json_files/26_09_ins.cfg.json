@@ -1,0 +1,58 @@
+{
+    "installer": "Rohan",
+    "number_of_devices": 11,
+    "VPP ID": 255,
+    "site id": 5,
+    "timezone":"Asia/Kolkata",
+    "mqtt server": "test.mqtt.org",
+    "device_list": [
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"Elite_440",
+            "device_id":"LT:Elite_440:5692927",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.252",
+                "port": "502",
+                "slave_id": "21",
+                "part_num":"Elite_440"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"Elite_440",
+            "device_id":"HT:Elite_440:5675231",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.252",
+                "port": "502",
+                "slave_id": "22",
+                "part_num":"Elite_440"
+            }  
+        },
+        {
+            "device_type":"meter",
+            "device_brand":"Secure",
+            "part_num":"wms",
+            "device_id":"wms:RS:8273829",
+            "device_serial_no":"2412843",
+            "comm_type": "modbus-tcp",
+            "num_phases":"3",
+            "phases":"1,2,3",
+            "modbus_tcp_details": {
+                "IP": "192.168.1.110",
+                "port": "502",
+                "slave_id": "1",
+                "part_num":"wms"
+            }  
+        }
+    ]
+}
