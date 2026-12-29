@@ -122,6 +122,13 @@ def readDeviceList():
         ctrl.device_list[-1].createMeasureRegisterMap()
         ctrl.device_list[-1].createControlRegisterMap()
 
+        if "rated_power" in device:
+            ctrl.device_list[-1].rated_power = eval(str(device["rated_power"]))
+        if "connected_to" in device:
+            ctrl.device_list[-1].connected_to = ctrl.deviceType_l2e[device["connected_to"]]
+        if "minimum_limit" in device:
+            ctrl.device_list[-1].minimum_limit = eval(str(device["minimum_limit"]))
+
 def batch_to_disk_loop():
     """Flushes 60-second in-RAM buffer to local SQLite database every 60 seconds."""
     db_mgr.init_db()
